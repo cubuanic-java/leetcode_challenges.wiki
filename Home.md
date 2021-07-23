@@ -2,9 +2,6 @@
 
 These are my solutions to leetcode problems.
 
-Most of the problems started by following this list:  
-https://seanprashad.com/leetcode-patterns/
-
 ## Arrays
 
 - [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
