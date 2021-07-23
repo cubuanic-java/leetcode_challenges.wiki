@@ -1,4 +1,23 @@
-# Problem Approach
+# Resources and Hints
+
+## Resources
+
+- https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed
+- https://www.geeksforgeeks.org/top-algorithms-and-data-structures-for-competitive-programming/?ref=rp
+- https://www.cs.usfca.edu/~galles/visualization/Algorithms.html
+- https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/index.htm
+
+### Books
+
+- https://runestone.academy/runestone/books/published/pythonds/index.html
+- https://www.amazon.com/Programming-Interview-Problems-Dynamic-solutions/dp/B08MSQ3S7V
+
+### Problem lists:
+
+- https://seanprashad.com/leetcode-patterns/
+
+
+## Problem Approach
 
 > Taken from the tips page on:
 >
