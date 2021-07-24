@@ -6,4 +6,4 @@
 
 ## Python
 
-- use a for loop when the number of iterations is known instead of while
+If the number of iterations is known beforehand; use a for loop instead of while. 
