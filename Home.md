@@ -1,6 +1,6 @@
-# Leetcode Problems
+# Leetcode.com Problems
 
-These are my solutions to leetcode problems.
+Index of solved leetcode.com problems by category.
 
 ## Arrays
 
