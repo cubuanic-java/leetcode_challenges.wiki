@@ -5,7 +5,7 @@ These are my solutions to leetcode problems.
 ## Arrays
 
 - [217. Contains Duplicate](https://github.com/mccornet/leetcode_challenges/wiki/LC-217.-Contains-Duplicate) - [LC](https://leetcode.com/problems/contains-duplicate/)
-- [268. Missing Number](https://leetcode.com/problems/missing-number/) (Bit Manipulation, Sum first n integers)
+- [268. Missing Number](https://github.com/mccornet/leetcode_challenges/wiki/LC-268.-Missing-Number) - [LC](https://leetcode.com/problems/missing-number/) (Bit Manipulation, Sum first n integers)
 - [448. Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
 - [136. Single Number](https://leetcode.com/problems/single-number/) (Bit Manipulation, XOR)
 - [1. Two Sum](https://leetcode.com/problems/two-sum/)
