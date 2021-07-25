@@ -8,12 +8,18 @@
 
 - If the number of iterations is known beforehand; use a for loop instead of while. (Example: merging two arrays, problem 11)
 
-- ```python
+- Avoid using max in every iteration
+  ```python
   if a < b: a = b  # a lot faster than using max
   a = max(a, b)
   ```
 
 - Merging sorted arrays is faster using sort due to the very clever timsort algorythm in python.
+
+- Use tuple unpacking to reverse a list in-place
+  ```python
+  reverse, reverse.next, head = head, reverse, head.next
+  ```
 
 ## C++
 
