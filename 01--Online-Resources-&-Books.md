@@ -4,10 +4,11 @@
 
 ### Python
 
-- 
+- [Python Wiki on One-Liners](https://wiki.python.org/moin/Powerful%20Python%20One-Liners)
 
 ### JavaScript
 
+- [Eloquent JavaScript](https://eloquentjavascript.net/)
 
 ### Algorithms
 
@@ -18,12 +19,17 @@
 
 ## Books
 
-### Python Books
+### Algorithm and Data Structures
 
-### Algorithm and Data Structures - Books
-
+- [Common-Sense Guide to Data Structures and Algorithms](https://www.amazon.com/Common-Sense-Guide-Structures-Algorithms-Second-dp-1680507222/dp/1680507222/ref=dp_ob_title_bk)
 - [Problem Solving with Algorithms and Data Structures using Python](https://runestone.academy/runestone/books/published/pythonds/index.html)
 - [Programming Interview Problems: Dynamic Programming](https://www.amazon.com/Programming-Interview-Problems-Dynamic-solutions/dp/B08MSQ3S7V)
+
+### Python
+
+- [Fluent Python](https://www.amazon.com/Fluent-Python-Concise-Effective-Programming/dp/1492056359/ref=pd_lpo_1?pd_rd_i=1492056359&psc=1)
+- [Python One-Liners](https://www.amazon.com/gp/product/B07ZY7XMX8)
+- [Python Tricks: The Book](https://www.amazon.com/Python-Tricks-Buffet-Awesome-Features/dp/1775093301)
 
 ## Problem lists:
 
