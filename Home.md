@@ -9,7 +9,7 @@ Index of solved leetcode.com problems by category.
 - [448. Find All Numbers Disappeared in an Array](https://github.com/mccornet/leetcode_challenges/wiki/LC-448.-Find-All-Numbers-Disappeared-in-an-Array) / [Leetcode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
 - [136. Single Number](https://leetcode.com/problems/single-number/) (Bit Manipulation, XOR)
 - [1. Two Sum](https://leetcode.com/problems/two-sum/)
-- [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)
+- [977. Squares of a Sorted Array](https://github.com/mccornet/leetcode_challenges/wiki/LC-977.-Squares-of-a-Sorted-Array) / [Leetcode](https://leetcode.com/problems/squares-of-a-sorted-array/)
 - [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) (Arrays, Two Pointers)
 - [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
 
