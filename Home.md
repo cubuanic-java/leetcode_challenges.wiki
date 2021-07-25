@@ -37,7 +37,7 @@ Index of solved leetcode.com problems by category.
 - [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 - [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
 - [322. Coin Change](https://leetcode.com/problems/coin-change/) (Bottom Up, BFS)
-- [494. Target Sum](https://leetcode.com/problems/target-sum/) (DP, BU)
+- [494. Target Sum](https://github.com/mccornet/leetcode_challenges/wiki/LC-494.-Target-Sum-(Medium)) / [Leetcode](https://leetcode.com/problems/target-sum/) (DP, BU)
 
 ## Binary Search
 
