@@ -13,6 +13,8 @@
   a = max(a, b)
   ```
 
+- Merging sorted arrays is faster using sort due to the very clever timsort algorythm in python.
+
 ## C++
 
 - Include these lines for a significant speed-up [source](https://www.geeksforgeeks.org/fast-io-for-competitive-programming/)
