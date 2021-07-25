@@ -4,9 +4,9 @@ Index of solved leetcode.com problems by category.
 
 ## Arrays
 
-- [217. Contains Duplicate](https://github.com/mccornet/leetcode_challenges/wiki/LC-217.-Contains-Duplicate) - [LC](https://leetcode.com/problems/contains-duplicate/)
-- [268. Missing Number](https://github.com/mccornet/leetcode_challenges/wiki/LC-268.-Missing-Number) - [LC](https://leetcode.com/problems/missing-number/) (Bit Manipulation, Sum first n integers)
-- [448. Find All Numbers Disappeared in an Array](https://github.com/mccornet/leetcode_challenges/wiki/LC-448.-Find-All-Numbers-Disappeared-in-an-Array) - [LC](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
+- [217. Contains Duplicate](https://github.com/mccornet/leetcode_challenges/wiki/LC-217.-Contains-Duplicate) / [Leetcode](https://leetcode.com/problems/contains-duplicate/)
+- [268. Missing Number](https://github.com/mccornet/leetcode_challenges/wiki/LC-268.-Missing-Number) / [Leetcode](https://leetcode.com/problems/missing-number/) (Bit Manipulation, Sum first n integers)
+- [448. Find All Numbers Disappeared in an Array](https://github.com/mccornet/leetcode_challenges/wiki/LC-448.-Find-All-Numbers-Disappeared-in-an-Array) / [Leetcode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
 - [136. Single Number](https://leetcode.com/problems/single-number/) (Bit Manipulation, XOR)
 - [1. Two Sum](https://leetcode.com/problems/two-sum/)
 - [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)
@@ -28,7 +28,7 @@ Index of solved leetcode.com problems by category.
 
 - [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
 - [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)  (In place reversal of linked list)
-- [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+- [11. Container With Most Water](https://github.com/mccornet/leetcode_challenges/wiki/LC-11.-Container-with-the-most-water-(Medium)) / [Leetcode](https://leetcode.com/problems/container-with-most-water/)
 
 ## Dynamic Programming
 
