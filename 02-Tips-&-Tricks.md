@@ -21,6 +21,8 @@
   reverse, reverse.next, head = head, reverse, head.next
   ```
 
+- Squaring a value is faster than abs(), in c++ this is not the case [LC 977](https://github.com/mccornet/leetcode_challenges/wiki/LC-977.-Squares-of-a-Sorted-Array)
+
 ## C++
 
 - Include these lines for a significant speed-up [source](https://www.geeksforgeeks.org/fast-io-for-competitive-programming/)
