@@ -14,6 +14,8 @@
   a = max(a, b)
   ```
 
+- a * a seems faster than a ** 2
+
 - Sorting semi sorted arrays is faster using sort due to the very clever timsort algorythm in python. Examples: [LC 997](https://github.com/mccornet/leetcode_challenges/wiki/LC-977.-Squares-of-a-Sorted-Array)
 
 - Use tuple unpacking to reverse a list in-place
