@@ -6,7 +6,7 @@
 
 ## Python
 
-- If the number of iterations is known beforehand; use a for loop instead of while. (Example: working with two arrays)
+- If the number of iterations is known beforehand; use a for loop instead of while. (Example: merging two arrays, problem 11)
 
 - ```python
   if a < b: a = b  # a lot faster than using max
