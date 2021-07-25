@@ -6,4 +6,9 @@
 
 ## Python
 
-If the number of iterations is known beforehand; use a for loop instead of while. 
+If the number of iterations is known beforehand; use a for loop instead of while.
+
+```python
+if a < b: a = b  # a lot faster than using max
+a = max(a, b)
+```
