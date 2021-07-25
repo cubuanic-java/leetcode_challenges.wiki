@@ -6,7 +6,7 @@
 
 ## Python
 
-- If the number of iterations is known beforehand; use a for loop instead of while. (Example: merging two arrays, problem 11)
+- If the number of iterations is known beforehand; use a for loop instead of while. (Example: merging two arrays, [LC 11](https://github.com/mccornet/leetcode_challenges/wiki/LC-11.-Container-with-the-most-water-(Medium))
 
 - Avoid using max in every iteration
   ```python
