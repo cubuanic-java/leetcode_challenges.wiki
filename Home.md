@@ -33,7 +33,7 @@ Index of solved leetcode.com problems by category.
 ## Dynamic Programming
 
 - [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
-- [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
+- [70. Climbing Stairs](https://github.com/mccornet/leetcode_challenges/wiki/LC-070.-Climbing-Stairs) / [Leetcode](https://leetcode.com/problems/climbing-stairs/)
 - [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 - [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
 - [322. Coin Change](https://github.com/mccornet/leetcode_challenges/wiki/LC-322.-Coin-Change) / [Leetcode](https://leetcode.com/problems/coin-change/) (Bottom Up, BFS)
