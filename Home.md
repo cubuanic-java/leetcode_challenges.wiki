@@ -1,6 +1,6 @@
 # Leetcode.com Problems
 
-Index of solved leetcode.com problems by category.
+Index of solved leetcode.com problems by category. Most links point to leetcode, unless there are two; in that case there is a wiki page with explanation. Mostly used for problems that are solved in multiple languages.
 
 ## Arrays
 
