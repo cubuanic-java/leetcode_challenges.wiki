@@ -27,7 +27,7 @@ Index of solved leetcode.com problems by category. Most links point to leetcode,
 ## Two Pointers
 
 - [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
-- [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)  (In place reversal of linked list)
+- [206. Reverse Linked List](https://github.com/mccornet/leetcode_challenges/wiki/LC-206.-Reverse-Linked-List) / [Leetcode](https://leetcode.com/problems/reverse-linked-list/)  (In place reversal of linked list)
 - [11. Container With Most Water](https://github.com/mccornet/leetcode_challenges/wiki/LC-11.-Container-with-the-most-water-(Medium)) / [Leetcode](https://leetcode.com/problems/container-with-most-water/)
 
 ## Dynamic Programming
