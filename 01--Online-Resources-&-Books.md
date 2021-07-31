@@ -5,6 +5,7 @@
 ### Python
 
 - [Python Wiki on One-Liners](https://wiki.python.org/moin/Powerful%20Python%20One-Liners)
+- [Geeks for Geeks python articles](https://www.geeksforgeeks.org/python-programming-language/?ref=shm)
 
 ### JavaScript
 
@@ -34,6 +35,11 @@
 ## Problem lists:
 
 - https://seanprashad.com/leetcode-patterns/
+- [Must do DP (LC)](https://leetcode.com/discuss/general-discussion/1050391/must-do-dynamic-programming-problems-category-wise)
+- [Other LC List post](https://leetcode.com/discuss/career/449135/How-to-effectively-use-LeetCode-to-prepare-for-interviews)
+- [1k problems post](https://leetcode.com/discuss/interview-question/1275185/solved-1k-problems)
+- [Problems listed by quality (sheet)](https://docs.google.com/spreadsheets/d/1KfZq_onP06UDqizkLOjraOfw2qIODDqMyd-3knUu3hA/edit#gid=196839908)
+
 
 
 ## Problem Approach
