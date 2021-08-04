@@ -1,5 +1,8 @@
 # Tips & Tricks
 
+- [Math](#Math)
+- [Python](#Python)
+
 ## Math
 
 - Sum of consecutive integers: 1/2 * n * (n+1)
